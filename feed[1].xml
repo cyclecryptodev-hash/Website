@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <rss version="2.0">
+    <channel>
+      <title>Happy Houseplants</title>
+      <link>https://example.com</link>
+      <description>Simple indoor plant care that actually works</description>
+      
+    <item>
+      <title>Snake Plant Care (Sansevieria / Dracaena trifasciata)</title>
+      <link>https://example.com/#/post/snake-plant-care</link>
+      <guid isPermaLink="false">snake-plant-care</guid>
+      <pubDate>Tue, 26 Aug 2025 20:33:04 +0000</pubDate>
+      <description>Beginner-proof care guide: light, watering, soil, propagation, and common problems.</description>
+    </item>
+    
+    <item>
+      <title>ZZ Plant Care (Zamioculcas zamiifolia)</title>
+      <link>https://example.com/#/post/zz-plant-care</link>
+      <guid isPermaLink="false">zz-plant-care</guid>
+      <pubDate>Tue, 26 Aug 2025 20:33:04 +0000</pubDate>
+      <description>Low light champ that tolerates neglect. Watering, light, soil, and troubleshooting.</description>
+    </item>
+    
+    <item>
+      <title>Pothos Care (Epipremnum aureum): The Beginner’s Vine</title>
+      <link>https://example.com/#/post/pothos-care</link>
+      <guid isPermaLink="false">pothos-care</guid>
+      <pubDate>Tue, 26 Aug 2025 20:33:04 +0000</pubDate>
+      <description>Fast-growing and forgiving. Learn watering, lighting, trailing tips, and propagation.</description>
+    </item>
+    
+    <item>
+      <title>Best Indoor Plants for Low Light (That Don’t Die)</title>
+      <link>https://example.com/#/post/best-low-light-plants</link>
+      <guid isPermaLink="false">best-low-light-plants</guid>
+      <pubDate>Tue, 26 Aug 2025 20:33:04 +0000</pubDate>
+      <description>Our shortlist of hardy, low-light champions for dim rooms and offices.</description>
+    </item>
+    
+    <item>
+      <title>How Often Should You Water Indoor Plants?</title>
+      <link>https://example.com/#/post/how-often-to-water-indoor-plants</link>
+      <guid isPermaLink="false">how-often-to-water-indoor-plants</guid>
+      <pubDate>Tue, 26 Aug 2025 20:33:04 +0000</pubDate>
+      <description>There’s no single schedule. Here’s a simple, foolproof method that works in any home.</description>
+    </item>
+    
+    </channel>
+  </rss>

@@ -1,0 +1,2 @@
+# Add your ad system records here once approved (e.g., Google AdSense):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
